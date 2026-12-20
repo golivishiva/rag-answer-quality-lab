@@ -1,0 +1,1 @@
+Ridge regression is linear regression with an L2 penalty, which is the sum of the squared coefficients multiplied by alpha. It shrinks the coefficients toward zero but rarely makes them exactly zero, so all the features stay in the model. It handles multicollinearity well and has a closed-form solution. A larger alpha means stronger shrinkage.

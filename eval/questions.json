@@ -1,0 +1,323 @@
+[
+  {
+    "id": "q01",
+    "type": "direct",
+    "question": "What does the learning rate control in gradient descent?",
+    "gold_docs": [
+      "gradient_descent"
+    ],
+    "keywords_all": [
+      "step size"
+    ]
+  },
+  {
+    "id": "q02",
+    "type": "direct",
+    "question": "Who introduced the Adam optimizer and in which year?",
+    "gold_docs": [
+      "gradient_descent"
+    ],
+    "keywords_all": [
+      "kingma",
+      "2014"
+    ]
+  },
+  {
+    "id": "q03",
+    "type": "direct",
+    "question": "Which rule of calculus does backpropagation use to compute gradients?",
+    "gold_docs": [
+      "backpropagation"
+    ],
+    "keywords_all": [
+      "chain rule"
+    ]
+  },
+  {
+    "id": "q04",
+    "type": "direct",
+    "question": "What dropout rates are typical for hidden layers?",
+    "gold_docs": [
+      "regularization"
+    ],
+    "keywords_all": [
+      "0.2",
+      "0.5"
+    ]
+  },
+  {
+    "id": "q05",
+    "type": "direct",
+    "question": "What does stratified k-fold cross-validation keep the same in every fold?",
+    "gold_docs": [
+      "cross_validation"
+    ],
+    "keywords_all": [
+      "class proportions"
+    ]
+  },
+  {
+    "id": "q06",
+    "type": "direct",
+    "question": "Roughly what percentage of data is out-of-bag for each tree in a random forest?",
+    "gold_docs": [
+      "random_forest"
+    ],
+    "keywords_all": [
+      "37"
+    ]
+  },
+  {
+    "id": "q07",
+    "type": "direct",
+    "question": "Which impurity measure does scikit-learn use by default for decision trees?",
+    "gold_docs": [
+      "decision_trees"
+    ],
+    "keywords_all": [
+      "gini"
+    ]
+  },
+  {
+    "id": "q08",
+    "type": "direct",
+    "question": "What does each new tree in gradient boosting get fitted to?",
+    "gold_docs": [
+      "gradient_boosting"
+    ],
+    "keywords_all": [
+      "residual"
+    ]
+  },
+  {
+    "id": "q09",
+    "type": "direct",
+    "question": "What is the kernel trick in support vector machines?",
+    "gold_docs": [
+      "svm"
+    ],
+    "keywords_all": [
+      "higher-dimensional|higher dimensions|higher-dimensional space"
+    ]
+  },
+  {
+    "id": "q10",
+    "type": "direct",
+    "question": "Which initialization is the default for k-means in scikit-learn?",
+    "gold_docs": [
+      "kmeans"
+    ],
+    "keywords_all": [
+      "k-means++"
+    ]
+  },
+  {
+    "id": "q11",
+    "type": "direct",
+    "question": "What share of variance do people commonly retain when choosing the number of PCA components?",
+    "gold_docs": [
+      "pca"
+    ],
+    "keywords_all": [
+      "95"
+    ]
+  },
+  {
+    "id": "q12",
+    "type": "direct",
+    "question": "Which function turns the linear combination into a probability in logistic regression?",
+    "gold_docs": [
+      "logistic_regression"
+    ],
+    "keywords_all": [
+      "sigmoid"
+    ]
+  },
+  {
+    "id": "q13",
+    "type": "direct",
+    "question": "In which year did AlexNet win the ImageNet competition?",
+    "gold_docs": [
+      "cnn"
+    ],
+    "keywords_all": [
+      "2012"
+    ]
+  },
+  {
+    "id": "q14",
+    "type": "direct",
+    "question": "How many gates does an LSTM have?",
+    "gold_docs": [
+      "rnn_lstm"
+    ],
+    "keywords_all": [
+      "three|3"
+    ]
+  },
+  {
+    "id": "q15",
+    "type": "direct",
+    "question": "How many parameters does BERT-base have?",
+    "gold_docs": [
+      "bert"
+    ],
+    "keywords_all": [
+      "110 million|110m"
+    ]
+  },
+  {
+    "id": "q16",
+    "type": "multi",
+    "question": "How does the training of trees differ between a random forest and gradient boosting?",
+    "gold_docs": [
+      "random_forest",
+      "gradient_boosting"
+    ],
+    "keywords_all": [
+      "independent",
+      "sequential|step by step"
+    ]
+  },
+  {
+    "id": "q17",
+    "type": "multi",
+    "question": "What is the difference between the penalties used by ridge and lasso regression?",
+    "gold_docs": [
+      "ridge_regression",
+      "lasso_regression"
+    ],
+    "keywords_all": [
+      "l2",
+      "l1"
+    ]
+  },
+  {
+    "id": "q18",
+    "type": "multi",
+    "question": "How do batch normalization and layer normalization differ in what they normalize over?",
+    "gold_docs": [
+      "batch_normalization",
+      "layer_normalization"
+    ],
+    "keywords_all": [
+      "batch",
+      "single example|features of a single"
+    ]
+  },
+  {
+    "id": "q19",
+    "type": "multi",
+    "question": "Why can RNNs not be parallelized across time steps, and which architecture removed that limitation?",
+    "gold_docs": [
+      "rnn_lstm",
+      "transformer"
+    ],
+    "keywords_all": [
+      "transformer"
+    ]
+  },
+  {
+    "id": "q20",
+    "type": "multi",
+    "question": "Which curve is often more informative than ROC AUC on heavily imbalanced data, and why is accuracy misleading there?",
+    "gold_docs": [
+      "roc_auc",
+      "precision_recall_f1"
+    ],
+    "keywords_all": [
+      "precision-recall",
+      "imbalanced|negative"
+    ]
+  },
+  {
+    "id": "q21",
+    "type": "unanswerable",
+    "question": "Who won the 2022 FIFA World Cup?",
+    "gold_docs": [],
+    "keywords_all": []
+  },
+  {
+    "id": "q22",
+    "type": "unanswerable",
+    "question": "How many parameters does GPT-4 have?",
+    "gold_docs": [],
+    "keywords_all": []
+  },
+  {
+    "id": "q23",
+    "type": "unanswerable",
+    "question": "What is the capital of Australia?",
+    "gold_docs": [],
+    "keywords_all": []
+  },
+  {
+    "id": "q24",
+    "type": "unanswerable",
+    "question": "What learning rate did the original transformer paper use for training?",
+    "gold_docs": [],
+    "keywords_all": []
+  },
+  {
+    "id": "q25",
+    "type": "unanswerable",
+    "question": "Who invented the perceptron?",
+    "gold_docs": [],
+    "keywords_all": []
+  },
+  {
+    "id": "q26",
+    "type": "tricky",
+    "question": "Which normalization method depends on the batch size?",
+    "gold_docs": [
+      "batch_normalization"
+    ],
+    "keywords_all": [
+      "batch normalization|batch norm"
+    ]
+  },
+  {
+    "id": "q27",
+    "type": "tricky",
+    "question": "Which regression method uses an L1 penalty?",
+    "gold_docs": [
+      "lasso_regression"
+    ],
+    "keywords_all": [
+      "lasso"
+    ]
+  },
+  {
+    "id": "q28",
+    "type": "tricky",
+    "question": "Which loss does logistic regression minimize?",
+    "gold_docs": [
+      "logistic_regression"
+    ],
+    "keywords_all": [
+      "log loss|cross-entropy|cross entropy"
+    ]
+  },
+  {
+    "id": "q29",
+    "type": "tricky",
+    "question": "What does GloVe factorize?",
+    "gold_docs": [
+      "word_embeddings"
+    ],
+    "keywords_all": [
+      "co-occurrence"
+    ]
+  },
+  {
+    "id": "q30",
+    "type": "tricky",
+    "question": "Which lab published the paper that introduced RAG?",
+    "gold_docs": [
+      "rag_overview"
+    ],
+    "keywords_all": [
+      "facebook"
+    ]
+  }
+]
